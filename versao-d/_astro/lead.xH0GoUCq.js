@@ -1,0 +1,1 @@
+var e=`lz-lead`;export{e as t};
