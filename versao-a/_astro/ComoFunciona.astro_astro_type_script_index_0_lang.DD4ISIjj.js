@@ -1,0 +1,1 @@
+var e=document.querySelector(`[data-passos]`);if(e){let t=new IntersectionObserver(([n])=>{n?.isIntersecting&&(e.setAttribute(`data-visto`,``),t.disconnect())},{threshold:.35});t.observe(e)}
